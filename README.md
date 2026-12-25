@@ -70,4 +70,5 @@ go test ./...
 
 Token counts are rough whitespace estimates, not model tokenizer counts. Snippets are sorted
 smallest-first for deterministic packing; ties are ordered by source path. This keeps cron
-jobs predictable, but it does not rank snippets by relevance.
+jobs predictable, but it does not rank snippets by relevance. Use `--stats` when you need to
+see which snippets were skipped.
